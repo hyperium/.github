@@ -8,8 +8,6 @@ on:
         type: boolean
         default: false
 
-permissions: {}
-
 jobs:
   verify-template:
     if: github.event.pull_request.author_association != 'MEMBER'
